@@ -1,0 +1,45 @@
+# Local meetings, evaluation material and private exports
+/LocalData/
+*.wav
+*.caf
+*.pcm
+*.m4a
+*.aac
+*.flac
+*.mp3
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Model weights and local model downloads
+/Models/
+/Resources/Models/
+*.onnx
+*.onnx.data
+*.ort
+*.mlmodelc/
+*.tar.bz2
+
+# Signing and device pairing
+*.p12
+*.p8
+*.mobileprovision
+*.mobiledevicepairing
+*.pairing
+.env
+.env.local
+
+# Generated Xcode projects, local settings and build products
+.DS_Store
+*.xcodeproj/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+build/
+*.ipa
+*.xcarchive/
+*.dSYM/
