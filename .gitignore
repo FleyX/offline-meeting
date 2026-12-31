@@ -17,6 +17,7 @@
 # Model weights and local model downloads
 /Models/
 /Resources/Models/
+/assets/models/
 *.onnx
 *.onnx.data
 *.ort
@@ -29,17 +30,53 @@
 *.mobileprovision
 *.mobiledevicepairing
 *.pairing
+*.jks
+*.keystore
+*.pfx
+/android/key.properties
 .env
 .env.local
 
-# Generated Xcode projects, local settings and build products
+# Dart and Flutter (keep pubspec.lock and platform project files)
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+**/flutter/ephemeral/
+*.iml
+.idea/
+
+# Android
+/android/.gradle/
+/android/.kotlin/
+/android/local.properties
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+*.apk
+*.aab
+
+# iOS (keep Runner.xcodeproj and shared schemes)
 .DS_Store
-*.xcodeproj/
 xcuserdata/
 *.xcuserstate
 DerivedData/
 .build/
-build/
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Runner/GeneratedPluginRegistrant.*
 *.ipa
 *.xcarchive/
 *.dSYM/
+
+# Desktop build products
+.vs/
+*.AppImage
+*.msix
+*.msi
